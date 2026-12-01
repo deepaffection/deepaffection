@@ -1,6 +1,3 @@
-<p align="center">
-  <a href="https://colormytree.me/2026/01KB8A775S6GGPJETJXQ275H71"><img alt="Project logo" src="https://file.garden/agWjfQyLHz7P5oua/3dgifmaker74692.gif" width="200">
-</p>
 
 <div align="center">
 
@@ -88,6 +85,11 @@
 ──────────────────────────────── <br>
 <a href="https://rentry.co/ptaccessories"><img src="https://img.shields.io/badge/pt accessories-rgba(0,0,0,0)?style=flat-square&labelColor=rgba(0,0,0,0)&color=rgba(0,0,0,0)" /></a> , <a href="https://rentry.co/howtotint"><img src="https://img.shields.io/badge/how to tint-rgba(0,0,0,0)?style=flat-square&labelColor=rgba(0,0,0,0)&color=rgba(0,0,0,0)" /></a> , <a href="https://rentry.co/ptskinguide"><img src="https://img.shields.io/badge/pt skin guide-rgba(0,0,0,0)?style=flat-square&labelColor=rgba(0,0,0,0)&color=rgba(0,0,0,0)" /></a>
 </table>
+
+<p align="center">
+  <a href="https://colormytree.me/2026/01KB8A775S6GGPJETJXQ275H71"><img alt="Project logo" src="https://file.garden/agWjfQyLHz7P5oua/3dgifmaker74692.gif" width="200">
+</p>
+
 
 
 <br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br>

@@ -1,5 +1,5 @@
 <p align="center">
-  <a href="https://colormytree.me/2026/01KB8A775S6GGPJETJXQ275H71"><img alt="Project logo" src="https://file.garden/agWjfQyLHz7P5oua/3dgifmaker56913.gif" width="200">
+  <a href="https://colormytree.me/2026/01KB8A775S6GGPJETJXQ275H71"><img alt="Project logo" src="https://file.garden/agWjfQyLHz7P5oua/3dgifmaker74692.gif" width="200">
 </p>
 
 <div align="center">
